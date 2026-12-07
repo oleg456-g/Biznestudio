@@ -1,0 +1,3 @@
+method,days,opening_stock,ordered_units,sold_units,closing_stock,revenue_rub,gross_profit_rub,markdown_rub,average_stock_cost_rub,storage_rub,transport_rub,pilot_profit_rub,delta_vs_mean_rub
+plain_mean,90,10600,7345,16471,1474,7414168.00,3009969.12,111212.52,1915919.05,14172.55,510000,2374584.05,0.00
+kmeans_q95,90,10600,20085,26300,4385,12822310.00,5205541.22,192334.65,2462039.83,18212.35,510000,4484994.22,2110410.17
